@@ -1,0 +1,74 @@
+.bills-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.bills-tabs button {
+  padding: 10px 18px;
+  border: 2px solid var(--border);
+  background: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.bills-tabs button.active {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.bills-tabs button:hover:not(.active) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.monthly-records {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.month-record-card {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.month-record-header {
+  padding: 18px 20px;
+  background: var(--primary-light);
+  border-bottom: 1px solid var(--border);
+}
+
+.month-record-header h3 {
+  font-family: var(--font-heading);
+  color: var(--primary-dark);
+  margin-bottom: 8px;
+}
+
+.month-record-summary {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.month-record-summary .paid { color: var(--success); font-weight: 600; }
+.month-record-summary .pending { color: var(--danger); font-weight: 600; }
+
+.bill-amount {
+  font-size: 22px;
+  color: var(--primary-dark);
+}
+
+.paid-check {
+  color: var(--success);
+  font-weight: 600;
+  font-size: 13px;
+}

@@ -1,0 +1,30 @@
+# Dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Backend build
+backend/target/
+backend/uploads/
+uploads/
+
+# Portable tools (download locally)
+tools/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local secrets (use application.properties.example)
+backend/src/main/resources/application.properties
+
+# Cursor
+.cursor/
+
+# Agent transcripts
+agent-transcripts/
